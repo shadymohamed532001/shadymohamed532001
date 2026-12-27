@@ -1,122 +1,88 @@
-<h1 align="center">
-  Hi, I'm Shady Mohamed 👋
-</h1>
-
-<h3 align="center">Flutter Developer | Mobile Application Developer</h3>
+<img src="images/banner.png" alt="Shady Mohamed, Flutter developer, with screens from six of his apps" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=900&color=2196F3&center=true&vCenter=true&width=750&lines=Building+scalable+cross-platform+applications;Flutter+%26+Dart+%7C+REST+APIs+%7C+Clean+Architecture;Turning+product+ideas+into+reliable+mobile+experiences" alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/shady-steha-182311230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:shadysteha571@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=shadymohamed532001&label=Profile+views&color=0553B1&style=for-the-badge" alt="Profile views" />
 </p>
+
+I'm a Flutter developer from Egypt with **4 years of experience** and **more than 10 apps** published on the App Store and Google Play. I take an app from the first screen to the store, and I work on the backend behind it when the project needs it.
+
+Right now I work on **EatYummy**, a food delivery platform with separate apps for customers, restaurants and drivers.
+
+## Work
+
+Most of these projects are commercial, so the code is private. Open a project to see its screens and features, or its store page.
+
+<table>
+  <tr>
+    <td width="100%" valign="top" colspan="2">
+      <a href="https://github.com/shadymohamed532001/hesba-showcase"><img src="images/hesba.png" alt="Hesba" /></a>
+      <h3><a href="https://github.com/shadymohamed532001/hesba-showcase">Hesba</a></h3>
+      <p>Money management for payment shops, on desktop and mobile. I designed and built the whole system.</p>
+      <p><sub>Flutter, NestJS, PostgreSQL</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shadymohamed532001/eatyummy-showcase"><img src="images/eatyummy.png" alt="EatYummy" /></a>
+      <h3><a href="https://github.com/shadymohamed532001/eatyummy-showcase">EatYummy</a></h3>
+      <p>Food delivery in Egypt: customer, restaurant and driver apps. 10K+ downloads.</p>
+      <p><sub>Flutter, REST APIs, Google Maps</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.eyad.gogo"><img src="images/gogo.png" alt="GOGO" /></a>
+      <h3><a href="https://play.google.com/store/apps/details?id=com.eyad.gogo">GOGO</a></h3>
+      <p>Ride booking with live driver tracking. 1K+ downloads.</p>
+      <p><sub>Flutter, maps, live location</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.alienfit.userapp"><img src="images/alienfit.png" alt="AlienFit" /></a>
+      <h3><a href="https://play.google.com/store/apps/details?id=com.alienfit.userapp">AlienFit</a></h3>
+      <p>Workout plans, food logging and a fitness community.</p>
+      <p><sub>Flutter, REST APIs, backend</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.aiot.poultry"><img src="images/the-poultry.png" alt="The Poultry" /></a>
+      <h3><a href="https://play.google.com/store/apps/details?id=com.aiot.poultry">The Poultry</a></h3>
+      <p>AI farm assistant and social network for poultry farmers. 5K+ downloads.</p>
+      <p><sub>Flutter, BLoC, Firebase</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.aoit.souvenir.prod"><img src="images/souvenir.png" alt="Souvenir" /></a>
+      <h3><a href="https://play.google.com/store/apps/details?id=com.aoit.souvenir.prod">Souvenir</a></h3>
+      <p>Courses and lectures for a language academy. 1K+ downloads.</p>
+      <p><sub>Flutter, BLoC, Firebase</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shadymohamed532001/Agri-tech360-Graduation-project"><img src="images/agritech360.png" alt="Agri-tech360" /></a>
+      <h3><a href="https://github.com/shadymohamed532001/Agri-tech360-Graduation-project">Agri-tech360</a></h3>
+      <p>Plant disease detection and crop recommendation. Graduation project, open source.</p>
+      <p><sub>Flutter, machine learning</sub></p>
+    </td>
+  </tr>
+</table>
+
+## Tools I use
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shadymohamed532001&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nodejs,nestjs,laravel,postgres,docker,figma,postman,git,github" alt="Flutter, Dart, Firebase, Node.js, NestJS, Laravel, PostgreSQL, Docker, Figma, Postman, Git, GitHub" />
 </p>
 
-## 👨‍💻 About Me
+- **Apps:** Flutter and Dart for Android, iOS, desktop and web
+- **State management:** BLoC, Cubit, Riverpod, Provider
+- **Structure:** Clean Architecture, SOLID
+- **Backend:** Node.js, NestJS, Laravel, REST APIs
+- **In production:** payment gateways, maps and live tracking, push notifications, CI/CD, store releases
 
-I'm a Flutter Developer specializing in building scalable, cross-platform mobile applications using Flutter and Dart.
+## Open source
 
-I currently contribute to **EatYummy**, where I develop and maintain the **Driver App** and **Restaurant Dashboard**, supporting delivery operations and restaurant order management.
+**[af_network_kit](https://github.com/shadymohamed532001/af_network_kit_package)**: a Dio networking toolkit for Dart and Flutter. When several requests fail with a 401, they share one token refresh and then retry. It also redacts secrets from logs and returns typed errors.
 
-I have worked on food delivery, agriculture, fitness, e-learning, and social networking applications. I focus on responsive user interfaces, reliable API integration, efficient state management, and clean, maintainable code.
+## Say hello
 
-- 🔭 Currently working on **EatYummy**
-- 🌱 Continuously improving my Flutter and software architecture skills
-- 👯 Open to collaborating on Flutter and mobile application projects
-- 💬 Ask me about Flutter, Dart, state management, and REST API integration
-
-## 🛠️ Languages and Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,figma,postman,git,github" alt="Languages and tools" />
-</p>
-
-**Development:** Flutter, Dart, Firebase, REST APIs, API Integration  
-**State Management:** BLoC, Cubit, Riverpod, Provider  
-**Architecture:** Clean Architecture, SOLID Principles  
-**Tools:** Git, GitHub, Postman, CI/CD, Unit Testing
-
-## 🚀 Samples from My Projects
-
-### EatYummy - Food Delivery Platform
-
-A food delivery platform that connects customers, restaurants, and drivers. I contribute to the **Driver App** and **Restaurant Dashboard**, supporting delivery workflows and restaurant order management.
-
-**Tech:** Flutter, Dart, REST APIs, State Management
-
-**EatYummy Customer App**
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/search?q=eat%20yummy&c=apps)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://apps.apple.com/eg/app/eatyummy/id6754251566)
-
-**EatYummy Driver App**
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.eatyummy.driver)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://apps.apple.com/eg/app/eatyummy-driver/id6757953514)
-
-**EatYummy Restaurant Dashboard**
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.eatyummy.admin_restaurant)
-
----
-
-### The Poultry - Social and Educational Platform
-
-A social media and educational platform built for farmers, providing industry content, communication features, and useful agricultural resources.
-
-**Tech:** Flutter, Dart, BLoC, Firebase
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.aiot.poultry)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://apps.apple.com/eg/app/the-poultry/id6743346393)
-
----
-
-### AlienFit - Fitness Application
-
-An educational fitness application that helps users learn about healthy nutrition and follow effective workout content.
-
-**Tech:** Flutter, Dart, REST APIs, State Management
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.alienfit.userapp)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://apps.apple.com/eg/app/alienfit/id6758953215)
-
----
-
-### Agritech 360 - Smart Farming Companion
-
-A smart farming application with machine-learning integration, designed to provide useful agricultural insights and tools.
-
-**Tech:** Flutter, Dart, Firebase, Machine Learning Integration
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shadymohamed532001/Agri-tech360-Graduation-project)
-
----
-
-### Souvenir - E-Learning Application
-
-An e-learning application with multiple user panels and role-based experiences for managing educational content and interactions.
-
-**Tech:** Flutter, Dart, BLoC, Firebase
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.aoit.souvenir.prod)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://apps.apple.com/eg/app/souvenir/id6743029470)
-
----
-
-### GOGO - Your Perfect App for Booking Passenger Rides Quickly and Easily
-
-Enjoy a seamless travel experience with GOGO, the smart app that connects you with available drivers anytime, anywhere.
-
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.eyad.gogo)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)](https://apps.apple.com/eg/app/gogo/id6752616214)
-
-## 📫 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/shady-steha-182311230/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:shadysteha571@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+I'm open to collaborating on Flutter and mobile projects. Reach me on [LinkedIn](https://www.linkedin.com/in/shady-steha-182311230/) or at [shadysteha571@gmail.com](mailto:shadysteha571@gmail.com).
