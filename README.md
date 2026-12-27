@@ -31,10 +31,10 @@ Most of these projects are commercial, so the code is private. Open a project to
       <p><sub>Flutter, REST APIs, Google Maps</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.eyad.gogo"><img src="images/gogo.png" alt="GOGO" /></a>
-      <h3><a href="https://play.google.com/store/apps/details?id=com.eyad.gogo">GOGO</a></h3>
-      <p>Ride booking with live driver tracking. 1K+ downloads.</p>
-      <p><sub>Flutter, maps, live location</sub></p>
+      <a href="https://github.com/shadymohamed532001/gogo-showcase"><img src="images/gogo.png" alt="GOGO" /></a>
+      <h3><a href="https://github.com/shadymohamed532001/gogo-showcase">GOGO</a></h3>
+      <p>Ride booking for El Arish and North Sinai, with a rider app and a driver app. 1K+ downloads.</p>
+      <p><sub>Flutter, Google Maps, Firebase</sub></p>
     </td>
   </tr>
   <tr>
