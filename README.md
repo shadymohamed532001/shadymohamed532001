@@ -27,7 +27,7 @@ Most of these projects are commercial, so the code is private. Open a project to
     <td width="50%" valign="top">
       <a href="https://github.com/shadymohamed532001/eatyummy-showcase"><img src="images/eatyummy.png" alt="EatYummy" /></a>
       <h3><a href="https://github.com/shadymohamed532001/eatyummy-showcase">EatYummy</a></h3>
-      <p>Food delivery in Egypt: customer, restaurant and driver apps. 10K+ downloads.</p>
+      <p>Food delivery in Egypt: three mobile apps, a restaurant platform, an admin dashboard and a CRM. 10K+ downloads.</p>
       <p><sub>Flutter, REST APIs, Google Maps</sub></p>
     </td>
     <td width="50%" valign="top">
