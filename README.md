@@ -39,10 +39,10 @@ Most of these projects are commercial, so the code is private. Open a project to
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.alienfit.userapp"><img src="images/alienfit.png" alt="AlienFit" /></a>
-      <h3><a href="https://play.google.com/store/apps/details?id=com.alienfit.userapp">AlienFit</a></h3>
-      <p>Workout plans, food logging and a fitness community.</p>
-      <p><sub>Flutter, REST APIs, backend</sub></p>
+      <a href="https://github.com/shadymohamed532001/alienfit-showcase"><img src="images/alienfit.png" alt="AlienFit" /></a>
+      <h3><a href="https://github.com/shadymohamed532001/alienfit-showcase">AlienFit</a></h3>
+      <p>Online coaching: a client app and an admin app for the coach. I built both Flutter apps.</p>
+      <p><sub>Flutter, Socket.IO, Node.js</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.aiot.poultry"><img src="images/the-poultry.png" alt="The Poultry" /></a>
